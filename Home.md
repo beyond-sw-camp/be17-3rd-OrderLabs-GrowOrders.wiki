@@ -1,5 +1,5 @@
 # 1. 시스템 아키텍처
-
+[시스템 아키텍처](https://github.com/beyond-sw-camp/be02-2nd-pampam-ecomerce/wiki/3.-%EC%8B%9C%EC%8A%A4%ED%85%9C-%EC%95%84%ED%82%A4%ED%85%8D%EC%B2%98#%EC%8B%9C%EC%8A%A4%ED%85%9C-%EC%95%84%ED%82%A4%ED%85%8D%EC%B3%90---%EB%AA%A8%EB%86%80%EB%A6%AC%EC%8B%9D)
 
 
 # 2. 소프트웨어 아키텍처
